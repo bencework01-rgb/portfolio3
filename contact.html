@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat - Bence Portfólió</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Bence<span>.</span></div>
+        <ul>
+            <li><a href="index.html">🏠 Főoldal</a></li>
+            <li><a href="about.html">👤 Rólam</a></li>
+            <li><a href="skills.html">⚡ Tudás</a></li>
+            <li><a href="projects.html">💻 Projektek</a></li>
+            <li><a href="contact.html" class="active">📬 Kapcsolat</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <section class="contact">
+        <div class="contact-header">
+            <h2>📬 Érj el!</h2>
+            <p class="contact-subtitle">Külön elérhetőségek, ahogy kérted</p>
+        </div>
+
+        <div class="contact-container">
+            <!-- BAL OLDAL - Elérhetőségek -->
+            <div class="contact-info">
+                <h3>📋 Elérhetőségeim</h3>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:bencework01@gmail.com" class="contact-value">bencework01@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <span class="contact-label">Telefon</span>
+                        <a href="tel:+36205375428" class="contact-value">0620-537-5428</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">💬</div>
+                    <div>
+                        <span class="contact-label">Elérhetőség</span>
+                        <span class="contact-value">Hétfő-Péntek 9:00-18:00</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <span class="contact-label">Válaszidő</span>
+                        <span class="contact-value">Általában 2 órán belül</span>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <p>📢 <strong>9/9-es szintű munka</strong> - garancia a minőségre!</p>
+                </div>
+            </div>
+
+            <!-- JOBB OLDAL - Űrlap -->
+            <div class="contact-form-wrapper">
+                <h3>✉️ Írj nekem üzenetet</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Neved</label>
+                        <input type="text" id="name" placeholder="Pl.: Kovács Béla" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email címed</label>
+                        <input type="email" id="email" placeholder="pelda@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Tárgy</label>
+                        <input type="text" id="subject" placeholder="Miről szeretnél beszélni?">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Üzenet</label>
+                        <textarea id="message" rows="5" placeholder="Írd le, miben segíthetek..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">🚀 Üzenet küldése</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Bence - Minden jog fenntartva. | Weboldal generálás & scriptelés 9-es szinten</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
